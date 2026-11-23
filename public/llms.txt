@@ -49,20 +49,21 @@ Bali Phone Repair operates three dedicated physical service locations across Sou
 - **Mobile On-Site Villa / Hotel Repair**: Dedicated motorcycle technicians dispatch directly to villas, hotels, cafes, and coworking spaces across Bali with complete diagnostic toolsets. Repairs completed in 30–60 minutes right in front of the customer.
 
 ## Important Pages
-- Homepage: https://baliphonerepair.com/
-- All Services: https://baliphonerepair.com/services
-- iPhone Repair Bali: https://baliphonerepair.com/services/iphone-repair-bali
-- MacBook Repair Bali: https://baliphonerepair.com/services/macbook-repair-bali
-- Android Repair Bali: https://baliphonerepair.com/services/android-repair-bali
-- Data Recovery Bali: https://baliphonerepair.com/services/data-recovery-bali
-- Service Areas: https://baliphonerepair.com/service-areas
-- Canggu Service Area: https://baliphonerepair.com/service-areas/canggu
-- Denpasar Service Area: https://baliphonerepair.com/service-areas/denpasar
-- Seminyak Service Area: https://baliphonerepair.com/service-areas/seminyak
-- Ubud Service Area: https://baliphonerepair.com/service-areas/ubud
-- Blog & Repair Guides: https://baliphonerepair.com/blog
+- [Homepage](https://baliphonerepair.com/): Official homepage with instant WhatsApp quote and workshop details.
+- [All Services](https://baliphonerepair.com/services): Overview of iPhone, Android, MacBook, and hardware repair services.
+- [iPhone Repair Bali](https://baliphonerepair.com/services/iphone-repair-bali): Screen replacement, battery swap, charging port, and water damage repair.
+- [MacBook Repair Bali](https://baliphonerepair.com/services/macbook-repair-bali): MacBook Pro and Air logic board diagnosis, battery, and screen repair.
+- [Android Repair Bali](https://baliphonerepair.com/services/android-repair-bali): Samsung Galaxy, Google Pixel, Xiaomi, and Android screen & battery repair.
+- [Data Recovery Bali](https://baliphonerepair.com/services/data-recovery-bali): Emergency liquid damage recovery, NAND data extraction, and logic board repair.
+- [Service Areas](https://baliphonerepair.com/service-areas): Full list of Bali areas served with on-site mobile villa technicians.
+- [Canggu Service Area](https://baliphonerepair.com/service-areas/canggu): Canggu, Berawa, Pererenan mobile repair coverage and iSmart Canggu workshop.
+- [Denpasar Service Area](https://baliphonerepair.com/service-areas/denpasar): Denpasar, Sanur central lab diagnostics and iSmart Teuku Umar branch.
+- [Seminyak Service Area](https://baliphonerepair.com/service-areas/seminyak): Seminyak and Kerobokan rapid villa service.
+- [Ubud Service Area](https://baliphonerepair.com/service-areas/ubud): Ubud mobile phone and laptop repair directly to your villa.
+- [Blog & Repair Guides](https://baliphonerepair.com/blog): Articles, tech guides, and device care tips for Bali travelers.
+- [Our Verified Partners](https://baliphonerepair.com/partners): Puco Rooftop coworking, Puri Canggu Rooms stay perks, and Warung Dangin dining discounts.
 
 ## Verification & Crawling
-- Sitemap: https://baliphonerepair.com/sitemap.xml
-- Robots: https://baliphonerepair.com/robots.txt
-- IndexNow Verification: https://baliphonerepair.com/4c3b28b78912443a9d94943fcf13db1b.txt
+- [Sitemap](https://baliphonerepair.com/sitemap.xml): XML sitemap for automated indexing.
+- [Robots](https://baliphonerepair.com/robots.txt): Machine crawler access rules and policy.
+- [IndexNow Verification](https://baliphonerepair.com/4c3b28b78912443a9d94943fcf13db1b.txt): Instant search indexing verification key.

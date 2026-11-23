@@ -40,7 +40,7 @@
         ['initials' => 'MB', 'name' => 'Marco B.', 'area' => 'Ubud', 'quote' => 'My iPhone battery was dying by lunchtime. The technician replaced it at my Airbnb in Ubud and now it easily lasts the entire day. Top notch service.'],
     ]);
     $homepageTestimonials = $fallbackTestimonials;
-    $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.jpg');
+    $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
     $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.jpg');
     $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.jpg');
     $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
@@ -65,13 +65,14 @@
   <meta name="twitter:description" content="{{ $ogDescription }}" />
   <meta name="twitter:image" content="{{ $ogImage }}" />
   <link rel="alternate" type="text/markdown" title="LLMs Context" href="{{ url('/llms.txt') }}" />
-  <link rel="preload" as="image" href="{{ asset($heroBgImg) }}" fetchpriority="high" />
+  <link rel="preload" as="image" href="{{ asset($heroBgImg) }}" type="image/webp" fetchpriority="high" />
   @include('public.partials.analytics-head')
   <link rel="icon" type="image/jpeg" href="{{ asset($assetBase.'logo-optimized.jpg') }}?v=20260711-favicon" />
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
-  <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" />
+  <link rel="preload" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" /></noscript>
 
   <style>
     /* -------------------------------------------------------------
@@ -428,7 +429,9 @@
       font-size: 20px;
       flex-shrink: 0;
     }
-    .trust-text h4 {
+    .trust-text h4,
+    .trust-text .trust-title {
+      display: block;
       font-size: 15px;
       font-weight: 700;
       color: var(--color-gray-900);
@@ -1197,7 +1200,7 @@
         </div>
       </a>
 
-      <nav class="nav-links-desktop" aria-label="Main navigation">
+      <nav class="nav-links-desktop" id="main-nav-links" aria-label="Main navigation">
         <a href="{{ route('services.show', 'iphone-repair-bali') }}">iPhone</a>
         <a href="{{ route('services.show', 'macbook-repair-bali') }}">MacBook</a>
         <a href="{{ route('services.show', 'android-repair-bali') }}">Android</a>
@@ -1216,7 +1219,7 @@
           <i class="fa-brands fa-whatsapp"></i>
           <span>Get a Quote</span>
         </a>
-        <button class="mobile-menu-btn" type="button" aria-label="Toggle menu" onclick="document.querySelector('.nav-links-desktop').classList.toggle('show-mobile')">&#9776;</button>
+        <button class="mobile-menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="main-nav-links" onclick="const nav = document.getElementById('main-nav-links'); nav.classList.toggle('show-mobile'); this.setAttribute('aria-expanded', nav.classList.contains('show-mobile'));">&#9776;</button>
       </div>
     </div>
   </header>
@@ -1225,7 +1228,7 @@
     <!-- Hero Section (Enlarged Title + Photo Background Slideshow + 3 Horizontal Photos) -->
     <section class="hero-container">
       @php
-        $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.jpg');
+        $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
         $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.jpg');
         $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.jpg');
         $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
@@ -1278,28 +1281,28 @@
         <div class="trust-item">
           <div class="trust-icon-box"><i class="fa-solid {{ $siteSettings['trust1_icon'] ?? 'fa-bolt' }}"></i></div>
           <div class="trust-text">
-            <h4>{{ $siteSettings['trust1_title'] ?? 'Same-Day Repair' }}</h4>
+            <strong class="trust-title">{{ $siteSettings['trust1_title'] ?? 'Same-Day Repair' }}</strong>
             <p>{{ $siteSettings['trust1_subtitle'] ?? 'Most repairs in 30-60 mins' }}</p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon-box"><i class="fa-solid {{ $siteSettings['trust2_icon'] ?? 'fa-shield-halved' }}"></i></div>
           <div class="trust-text">
-            <h4>{{ $siteSettings['trust2_title'] ?? '30 to 60-Day Warranty' }}</h4>
+            <strong class="trust-title">{{ $siteSettings['trust2_title'] ?? '30 to 60-Day Warranty' }}</strong>
             <p>{{ $siteSettings['trust2_subtitle'] ?? 'Full coverage on parts & labor' }}</p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon-box"><i class="fa-solid {{ $siteSettings['trust3_icon'] ?? 'fa-motorcycle' }}"></i></div>
           <div class="trust-text">
-            <h4>{{ $siteSettings['trust3_title'] ?? 'We Come to You' }}</h4>
+            <strong class="trust-title">{{ $siteSettings['trust3_title'] ?? 'We Come to You' }}</strong>
             <p>{{ $siteSettings['trust3_subtitle'] ?? 'Villa, hotel, or cafe anywhere in Bali' }}</p>
           </div>
         </div>
         <div class="trust-item">
           <div class="trust-icon-box"><i class="fa-solid {{ $siteSettings['trust4_icon'] ?? 'fa-screwdriver-wrench' }}"></i></div>
           <div class="trust-text">
-            <h4>{{ $siteSettings['trust4_title'] ?? 'Quality Parts' }}</h4>
+            <strong class="trust-title">{{ $siteSettings['trust4_title'] ?? 'Quality Parts' }}</strong>
             <p>{{ $siteSettings['trust4_subtitle'] ?? 'OEM & premium grade components' }}</p>
           </div>
         </div>

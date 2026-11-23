@@ -14,6 +14,7 @@
             </div>
         </div>
         <nav class="footer-links" aria-label="Footer navigation">
+            <h2 class="sr-only" style="position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0;">Footer Navigation</h2>
             <div>
                 <h3>Repair Services</h3>
                 <a href="{{ route('services.show', 'iphone-repair-bali') }}">Screen repair</a>

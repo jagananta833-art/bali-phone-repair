@@ -41,9 +41,9 @@
     ]);
     $homepageTestimonials = $fallbackTestimonials;
     $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
-    $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.jpg');
-    $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.jpg');
-    $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
+    $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.webp');
+    $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.webp');
+    $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.webp');
 @endphp<!doctype html>
 <html lang="en">
 <head>
@@ -490,6 +490,10 @@
       margin-bottom: 44px;
     }
     .category-pills-row button {
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 14px;
@@ -843,7 +847,7 @@
     .extra-card-badge {
       font-size: 12px;
       font-weight: 700;
-      color: #d97706;
+      color: #b45309;
       text-transform: uppercase;
       letter-spacing: .04em;
       margin-bottom: 6px;
@@ -1037,6 +1041,16 @@
         border-radius: 50%;
       }
     }
+
+    /* Accessibility: Touch target sizes for footer icons */
+    .footer-social a {
+      width: 44px !important;
+      height: 44px !important;
+      font-size: 18px !important;
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+    }
   </style>
 
   <script type="application/ld+json">
@@ -1229,9 +1243,9 @@
     <section class="hero-container">
       @php
         $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
-        $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.jpg');
-        $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.jpg');
-        $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
+        $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.webp');
+        $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.webp');
+        $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.webp');
       @endphp
       <div class="hero-bg-slider" aria-hidden="true">
         <div class="hero-bg-slide active" style="background-image: url('{{ asset($heroBgImg) }}');"></div>
@@ -1605,10 +1619,10 @@
             🛵 <strong>Service:</strong> Walk-in Workshop • In-Villa Service • Courier Pickup
           </div>
           <div style="display: flex; gap: 8px;">
-            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20iSmart%20Canggu%2C%20I%20need%20repair%20assistance" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none;">
+            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20iSmart%20Canggu%2C%20I%20need%20repair%20assistance" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
               <i class="fa-brands fa-whatsapp"></i> Chat Canggu
             </a>
-            <a href="{{ url('/service-areas/canggu') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200);">
+            <a href="{{ url('/service-areas/canggu') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200); min-height: 44px; display: inline-flex; align-items: center; justify-content: center;">
               Area Info
             </a>
           </div>
@@ -1633,10 +1647,10 @@
             🛵 <strong>Service:</strong> Walk-in Workshop • Advanced Diagnostics • Data Recovery
           </div>
           <div style="display: flex; gap: 8px;">
-            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20Bale%20Bali%20Workshop%2C%20I%20have%20a%20device%20repair%20inquiry" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none;">
+            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20Bale%20Bali%20Workshop%2C%20I%20have%20a%20device%20repair%20inquiry" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
               <i class="fa-brands fa-whatsapp"></i> Chat Workshop
             </a>
-            <a href="{{ url('/service-areas/denpasar') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200);">
+            <a href="{{ url('/service-areas/denpasar') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200); min-height: 44px; display: inline-flex; align-items: center; justify-content: center;">
               Area Info
             </a>
           </div>
@@ -1661,10 +1675,10 @@
             🛵 <strong>Service:</strong> Walk-in Workshop • Board Micro-Soldering • Laser Glass
           </div>
           <div style="display: flex; gap: 8px;">
-            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20iSmart%20Teuku%20Umar%2C%20I%20need%20board%20or%20screen%20repair" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none;">
+            <a href="https://wa.me/{{ $whatsapp }}?text=Hi%20iSmart%20Teuku%20Umar%2C%20I%20need%20board%20or%20screen%20repair" target="_blank" rel="noreferrer" style="flex: 1; text-align: center; background: #0f172a; color: #ffffff; padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
               <i class="fa-brands fa-whatsapp"></i> Chat Teuku Umar
             </a>
-            <a href="{{ url('/service-areas/denpasar') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200);">
+            <a href="{{ url('/service-areas/denpasar') }}" style="text-align: center; background: var(--color-gray-100); color: var(--color-gray-900); padding: 10px 14px; border-radius: 8px; font-weight: 600; font-size: 0.875rem; text-decoration: none; border: 1px solid var(--color-gray-200); min-height: 44px; display: inline-flex; align-items: center; justify-content: center;">
               Area Info
             </a>
           </div>

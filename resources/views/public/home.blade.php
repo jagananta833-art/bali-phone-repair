@@ -40,6 +40,10 @@
         ['initials' => 'MB', 'name' => 'Marco B.', 'area' => 'Ubud', 'quote' => 'My iPhone battery was dying by lunchtime. The technician replaced it at my Airbnb in Ubud and now it easily lasts the entire day. Top notch service.'],
     ]);
     $homepageTestimonials = $fallbackTestimonials;
+    $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.jpg');
+    $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.jpg');
+    $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.jpg');
+    $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
 @endphp<!doctype html>
 <html lang="en">
 <head>
@@ -60,10 +64,14 @@
   <meta name="twitter:title" content="{{ $ogTitle }}" />
   <meta name="twitter:description" content="{{ $ogDescription }}" />
   <meta name="twitter:image" content="{{ $ogImage }}" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="{{ url('/llms.txt') }}" />
+  <link rel="preload" as="image" href="{{ asset($heroBgImg) }}" fetchpriority="high" />
   @include('public.partials.analytics-head')
   <link rel="icon" type="image/jpeg" href="{{ asset($assetBase.'logo-optimized.jpg') }}?v=20260711-favicon" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v={{ time() }}" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" />
 
   <style>
     /* -------------------------------------------------------------
@@ -80,7 +88,7 @@
       --color-gray-900: #111827;
       --color-gray-700: #374151;
       --color-gray-600: #4b5563;
-      --color-gray-500: #6b7280;
+      --color-gray-500: #4b5563;
       --color-gray-200: #e5e7eb;
       --color-gray-100: #f3f4f6;
       --color-gray-50: #f9fafb;
@@ -708,9 +716,13 @@
       margin: 0 auto 24px;
     }
     .area-badge-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
       background: var(--color-gray-100);
       color: var(--color-gray-700);
-      padding: 9px 20px;
+      padding: 10px 22px;
       border-radius: 999px;
       font-size: 14px;
       font-weight: 600;
@@ -1219,7 +1231,7 @@
         $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.jpg');
       @endphp
       <div class="hero-bg-slider" aria-hidden="true">
-        <div class="hero-bg-slide active" style="background-image: url('{{ asset($heroBgImg) }}?v={{ time() }}');"></div>
+        <div class="hero-bg-slide active" style="background-image: url('{{ asset($heroBgImg) }}');"></div>
         <div class="hero-bg-overlay"></div>
       </div>
       <div class="hero-content">
@@ -1244,15 +1256,15 @@
         <!-- 3 Horizontal Technician Photos -->
         <div class="hero-photos-trio" aria-label="Our Certified Technicians in Bali">
           <figure class="hero-photo-card">
-            <img src="{{ asset($heroCard1Img) }}" alt="Bali Phone Repair technician" width="675" height="506" />
+            <img src="{{ asset($heroCard1Img) }}" alt="Bali Phone Repair technician" width="675" height="506" loading="lazy" decoding="async" />
             <span class="hero-photo-tag"><i class="fa-solid {{ $siteSettings['hero_card1_tag_icon'] ?? 'fa-certificate' }}"></i> {{ $siteSettings['hero_card1_tag'] ?? 'Certified Tech' }}</span>
           </figure>
           <figure class="hero-photo-card">
-            <img src="{{ asset($heroCard2Img) }}" alt="Bali Phone Repair precision tools" width="675" height="506" />
+            <img src="{{ asset($heroCard2Img) }}" alt="Bali Phone Repair precision tools" width="675" height="506" loading="lazy" decoding="async" />
             <span class="hero-photo-tag"><i class="fa-solid {{ $siteSettings['hero_card2_tag_icon'] ?? 'fa-screwdriver-wrench' }}"></i> {{ $siteSettings['hero_card2_tag'] ?? 'OEM Parts' }}</span>
           </figure>
           <figure class="hero-photo-card">
-            <img src="{{ asset($heroCard3Img) }}" alt="Bali Phone Repair mobile service" width="675" height="506" />
+            <img src="{{ asset($heroCard3Img) }}" alt="Bali Phone Repair mobile service" width="675" height="506" loading="lazy" decoding="async" />
             <span class="hero-photo-tag"><i class="fa-solid {{ $siteSettings['hero_card3_tag_icon'] ?? 'fa-shield-halved' }}"></i> {{ $siteSettings['hero_card3_tag'] ?? '30-60 Day Warranty' }}</span>
           </figure>
         </div>
@@ -1302,13 +1314,13 @@
         <p class="section-main-subtitle">{{ $siteSettings['services_subtitle'] ?? 'Professional phone and laptop repairs at your location. All prices include parts, labor, and travel.' }}</p>
       </div>
 
-      <!-- Filter Tabs -->
-      <div class="category-pills-row" role="tablist" aria-label="Repair service categories">
-        <button class="active" data-filter="all">All Repairs (6)</button>
-        <button data-filter="iphone">iPhone (3)</button>
-        <button data-filter="android">Samsung &amp; Android (3)</button>
-        <button data-filter="macbook">MacBook &amp; Laptop (2)</button>
-        <button data-filter="software">Software (1)</button>
+      <!-- Filter Buttons -->
+      <div class="category-pills-row" aria-label="Repair service categories">
+        <button class="active" type="button" data-filter="all">All Repairs (6)</button>
+        <button type="button" data-filter="iphone">iPhone (3)</button>
+        <button type="button" data-filter="android">Samsung &amp; Android (3)</button>
+        <button type="button" data-filter="macbook">MacBook &amp; Laptop (2)</button>
+        <button type="button" data-filter="software">Software (1)</button>
       </div>
 
       <!-- 3-Column Service Cards Grid -->
@@ -1520,7 +1532,7 @@
       <div class="extra-services-grid">
         <article class="extra-card" id="jual-beli">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card1_image']) ? asset($siteSettings['extra_card1_image']) : asset($assetBase.'iphone-buy-sell-optimized.jpg') }}" alt="iPhone buy and sell in Bali" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card1_image']) ? asset($siteSettings['extra_card1_image']) : asset($assetBase.'iphone-buy-sell-optimized.jpg') }}" alt="iPhone buy and sell in Bali" width="400" height="267" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card1_badge'] ?? 'Buy & Sell' }}</span>
@@ -1534,7 +1546,7 @@
 
         <article class="extra-card" id="rental">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card2_image']) ? asset($siteSettings['extra_card2_image']) : asset($assetBase.'macbook-m1-optimized.jpg') }}" alt="MacBook Pro M1 rental in Bali" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card2_image']) ? asset($siteSettings['extra_card2_image']) : asset($assetBase.'macbook-m1-optimized.jpg') }}" alt="MacBook Pro M1 rental in Bali" width="400" height="267" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card2_badge'] ?? 'Daily / Weekly' }}</span>
@@ -1548,7 +1560,7 @@
 
         <article class="extra-card">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card3_image']) ? asset($siteSettings['extra_card3_image']) : asset($assetBase.'costumer-documentation-optimized.jpg') }}" alt="Home service documentation in Bali" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card3_image']) ? asset($siteSettings['extra_card3_image']) : asset($assetBase.'costumer-documentation-optimized.jpg') }}" alt="Home service documentation in Bali" width="400" height="267" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card3_badge'] ?? 'Home Care Service' }}</span>
@@ -1713,7 +1725,7 @@
                 <!-- Partner 1: Puco Rooftop -->
                 <div style="display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px;">
                   <div style="width: 58px; height: 58px; border-radius: 12px; background: #0f172a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; border: 1px solid #e2e8f0;">
-                    <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" style="width: 100%; height: 100%; object-fit: cover;" />
+                    <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" width="58" height="58" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
                   </div>
                   <div style="flex: 1; min-width: 0;">
                     <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
@@ -1731,7 +1743,7 @@
                 <!-- Partner 2: Puri Canggu Rooms -->
                 <div style="display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px;">
                   <div style="width: 58px; height: 58px; border-radius: 12px; background: #f1f5f9; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; border: 1px solid #e2e8f0;">
-                    <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" style="width: 100%; height: 100%; object-fit: cover;" />
+                    <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" width="58" height="58" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: cover;" />
                   </div>
                   <div style="flex: 1; min-width: 0;">
                     <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">
@@ -1749,7 +1761,7 @@
                 <!-- Partner 3: Warung Dangin -->
                 <div style="display: flex; align-items: center; gap: 14px; padding: 12px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 14px;">
                   <div style="width: 58px; height: 58px; border-radius: 12px; background: #0f172a; display: flex; align-items: center; justify-content: center; flex-shrink: 0; overflow: hidden; border: 1px solid #e2e8f0;">
-                    <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" style="width: 100%; height: 100%; object-fit: contain; padding: 6px;" />
+                    <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" width="58" height="58" loading="lazy" decoding="async" style="width: 100%; height: 100%; object-fit: contain; padding: 6px;" />
                   </div>
                   <div style="flex: 1; min-width: 0;">
                     <div style="display: flex; align-items: center; justify-content: space-between; gap: 6px; flex-wrap: wrap; margin-bottom: 2px;">

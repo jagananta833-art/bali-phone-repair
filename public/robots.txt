@@ -22,3 +22,5 @@ Disallow: /admin
 Disallow: /login
 
 Sitemap: https://baliphonerepair.com/sitemap.xml
+# LLMs Machine-Readable Summary
+# LLMs: https://baliphonerepair.com/llms.txt

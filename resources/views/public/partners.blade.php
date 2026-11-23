@@ -32,10 +32,13 @@
   <meta name="twitter:title" content="{{ $title }}" />
   <meta name="twitter:description" content="{{ $description }}" />
   <meta name="twitter:image" content="{{ asset('assets/images/partners/puco-rooftop.webp') }}" />
+  <link rel="alternate" type="text/markdown" title="LLMs Context" href="{{ url('/llms.txt') }}" />
   @include('public.partials.analytics-head')
   <link rel="icon" type="image/jpeg" href="{{ asset($assetBase.'logo-optimized.jpg') }}?v=20260711-favicon" />
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-  <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=partners-v3" />
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
+  <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
+  <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" />
 
   <style>
     :root {
@@ -606,7 +609,7 @@
               <!-- Partner 1: Puco Rooftop -->
               <div class="partner-trio-item">
                 <div class="partner-trio-logo dark-bg">
-                  <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" />
+                  <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" width="58" height="58" loading="lazy" decoding="async" />
                 </div>
                 <div class="partner-trio-detail">
                   <div class="partner-trio-meta">
@@ -624,7 +627,7 @@
               <!-- Partner 2: Puri Canggu Rooms -->
               <div class="partner-trio-item">
                 <div class="partner-trio-logo light-bg">
-                  <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" />
+                  <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" width="58" height="58" loading="lazy" decoding="async" />
                 </div>
                 <div class="partner-trio-detail">
                   <div class="partner-trio-meta">
@@ -642,7 +645,7 @@
               <!-- Partner 3: Warung Dangin -->
               <div class="partner-trio-item">
                 <div class="partner-trio-logo dark-bg">
-                  <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" class="img-contain" />
+                  <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" class="img-contain" width="58" height="58" loading="lazy" decoding="async" />
                 </div>
                 <div class="partner-trio-detail">
                   <div class="partner-trio-meta">
@@ -687,7 +690,7 @@
           <article class="partner-full-card">
             <div class="pcard-header">
               <div class="pcard-logo-box dark">
-                <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" />
+                <img src="{{ asset('assets/images/partners/puco-rooftop.webp') }}" alt="Puco Rooftop" width="52" height="52" loading="lazy" decoding="async" />
               </div>
               <div class="pcard-title">
                 <h3>Puco Rooftop</h3>
@@ -710,7 +713,7 @@
           <article class="partner-full-card">
             <div class="pcard-header">
               <div class="pcard-logo-box light">
-                <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" />
+                <img src="{{ asset('assets/images/partners/puri-canggu-rooms.webp') }}" alt="Puri Canggu Rooms" width="52" height="52" loading="lazy" decoding="async" />
               </div>
               <div class="pcard-title">
                 <h3>Puri Canggu Rooms</h3>
@@ -733,7 +736,7 @@
           <article class="partner-full-card">
             <div class="pcard-header">
               <div class="pcard-logo-box dark">
-                <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" class="contain" />
+                <img src="{{ asset('assets/images/partners/warung-dangin.webp') }}" alt="Warung Dangin" class="contain" width="52" height="52" loading="lazy" decoding="async" />
               </div>
               <div class="pcard-title">
                 <h3>Warung Dangin</h3>

@@ -37,10 +37,13 @@
     <meta name="twitter:title" content="{{ $title }}">
     <meta name="twitter:description" content="{{ $description }}">
     <meta name="twitter:image" content="{{ $image }}">
+    <link rel="alternate" type="text/markdown" title="LLMs Context" href="{{ url('/llms.txt') }}">
     @include('public.partials.analytics-head')
     <link rel="icon" type="image/jpeg" href="{{ asset($assetBase.'logo-optimized.jpg') }}?v=20260711-favicon">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=theme-sync-v1">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"></noscript>
+    <link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt">
     <style>
         :root {
             --primary-gold: #D4A346;
@@ -53,7 +56,7 @@
             --color-gray-800: #1f2937;
             --color-gray-700: #374151;
             --color-gray-600: #4b5563;
-            --color-gray-500: #6b7280;
+            --color-gray-500: #4b5563;
             --color-gray-200: #e5e7eb;
             --color-gray-100: #f3f4f6;
             --color-gray-50: #f9fafb;

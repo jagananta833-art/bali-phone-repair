@@ -41,7 +41,6 @@
                 <a href="{{ route('partners.index') }}">Partners</a>
                 <a href="{{ route('areas.index') }}">Service Areas</a>
                 <a href="{{ route('areas.index') }}">Home Care</a>
-                <a href="{{ route('home') }}#harga">Pricing</a>
                 <a href="{{ route('home') }}#faq">FAQ</a>
                 <a href="{{ route('contact') }}">Contact us</a>
                 <a href="{{ route('areas.index') }}">Bali coverage</a>

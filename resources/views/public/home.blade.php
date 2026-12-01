@@ -71,8 +71,8 @@
   <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin />
   <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" />
   <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" /></noscript>
-  <link rel="preload" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" as="style" onload="this.onload=null;this.rel='stylesheet'" />
-  <noscript><link rel="stylesheet" href="{{ asset($assetBase.'styles-improved.css') }}?v=20261123-opt" /></noscript>
+  <link rel="preload" href="{{ asset($assetBase.'footer-min.css') }}?v=20261201-opt" as="style" onload="this.onload=null;this.rel='stylesheet'" />
+  <noscript><link rel="stylesheet" href="{{ asset($assetBase.'footer-min.css') }}?v=20261201-opt" /></noscript>
 
   <style>
     /* -------------------------------------------------------------
@@ -240,9 +240,10 @@
     .hero-bg-slide {
       position: absolute;
       inset: 0;
-      background-size: cover;
-      background-repeat: no-repeat;
-      background-position: center 50%;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 50%;
       opacity: 1;
       transform: scale(1);
     }
@@ -1242,7 +1243,7 @@
         $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.webp');
       @endphp
       <div class="hero-bg-slider" aria-hidden="true">
-        <div class="hero-bg-slide active" style="background-image: url('{{ asset($heroBgImg) }}');"></div>
+        <img class="hero-bg-slide active" src="{{ asset($heroBgImg) }}" alt="" width="1024" height="682" fetchpriority="high" decoding="sync" />
         <div class="hero-bg-overlay"></div>
       </div>
       <div class="hero-content">
@@ -1339,7 +1340,7 @@
         <!-- Card 1: Screen Replacement -->
         <article class="service-card service-item-card" data-category="iphone android">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'change-screen-optimized.jpg') }}" alt="iPhone Screen Repair in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'change-screen-optimized.webp') }}" alt="iPhone Screen Repair in Bali" width="640" height="640" loading="lazy" decoding="async" />
             <span class="badge-duration">30-60 min</span>
             <span class="badge-status-dark">Popular</span>
           </div>
@@ -1355,7 +1356,7 @@
         <!-- Card 2: Battery Replacement -->
         <article class="service-card service-item-card" data-category="iphone android macbook">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'replace-the-battery-optimized.jpg') }}" alt="iPhone Battery Replacement in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'replace-the-battery-optimized.webp') }}" alt="iPhone Battery Replacement in Bali" width="640" height="361" loading="lazy" decoding="async" />
             <span class="badge-duration">20-40 min</span>
             <span class="badge-status-dark">Popular</span>
           </div>
@@ -1371,7 +1372,7 @@
         <!-- Card 3: Charging Port Repair -->
         <article class="service-card service-item-card" data-category="iphone android">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'charging-problem-optimized.jpg') }}" alt="Charging Port Repair in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'charging-problem-optimized.webp') }}" alt="Charging Port Repair in Bali" width="640" height="853" loading="lazy" decoding="async" />
             <span class="badge-duration">20-30 min</span>
             <span class="badge-status-dark">Quick Fix</span>
           </div>
@@ -1387,7 +1388,7 @@
         <!-- Card 4: Water Damage Recovery -->
         <article class="service-card service-item-card" data-category="iphone android macbook">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'hit-by-water-optimized.jpg') }}" alt="Water Damage Recovery in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'hit-by-water-optimized.webp') }}" alt="Water Damage Recovery in Bali" width="640" height="853" loading="lazy" decoding="async" />
             <span class="badge-duration">Immediate</span>
             <span class="badge-status-red">Urgent Rescue</span>
           </div>
@@ -1403,7 +1404,7 @@
         <!-- Card 5: MacBook & Laptop Repair -->
         <article class="service-card service-item-card" data-category="macbook">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'keyboard-trackpad-fan-optimized.jpg') }}" alt="MacBook and Laptop Repair in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'keyboard-trackpad-fan-optimized.webp') }}" alt="MacBook and Laptop Repair in Bali" width="640" height="480" loading="lazy" decoding="async" />
             <span class="badge-duration">45-90 min</span>
             <span class="badge-status-dark">MacBook / Laptop</span>
           </div>
@@ -1419,7 +1420,7 @@
         <!-- Card 6: Software & Data Recovery -->
         <article class="service-card service-item-card" data-category="software">
           <div class="card-photo-wrapper">
-            <img src="{{ asset($assetBase.'software-dan-data-optimized.jpg') }}" alt="Software and Data Recovery in Bali" width="900" height="675" loading="lazy" decoding="async" />
+            <img src="{{ asset($assetBase.'software-dan-data-optimized.webp') }}" alt="Software and Data Recovery in Bali" width="640" height="640" loading="lazy" decoding="async" />
             <span class="badge-duration">15-30 min</span>
             <span class="badge-status-dark">Software &amp; OS</span>
           </div>
@@ -1537,7 +1538,7 @@
       <div class="extra-services-grid">
         <article class="extra-card" id="jual-beli">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card1_image']) ? asset($siteSettings['extra_card1_image']) : asset($assetBase.'iphone-buy-sell-optimized.jpg') }}" alt="iPhone buy and sell in Bali" width="400" height="267" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card1_image']) ? asset($siteSettings['extra_card1_image']) : asset($assetBase.'iphone-buy-sell-optimized.webp') }}" alt="iPhone buy and sell in Bali" width="640" height="427" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card1_badge'] ?? 'Buy & Sell' }}</span>
@@ -1551,7 +1552,7 @@
 
         <article class="extra-card" id="rental">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card2_image']) ? asset($siteSettings['extra_card2_image']) : asset($assetBase.'macbook-m1-optimized.jpg') }}" alt="MacBook Pro M1 rental in Bali" width="400" height="267" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card2_image']) ? asset($siteSettings['extra_card2_image']) : asset($assetBase.'macbook-m1-optimized.webp') }}" alt="MacBook Pro M1 rental in Bali" width="640" height="480" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card2_badge'] ?? 'Daily / Weekly' }}</span>
@@ -1565,7 +1566,7 @@
 
         <article class="extra-card">
           <div class="extra-card-media">
-            <img src="{{ !empty($siteSettings['extra_card3_image']) ? asset($siteSettings['extra_card3_image']) : asset($assetBase.'costumer-documentation-optimized.jpg') }}" alt="Home service documentation in Bali" width="400" height="267" loading="lazy" decoding="async" />
+            <img src="{{ !empty($siteSettings['extra_card3_image']) ? asset($siteSettings['extra_card3_image']) : asset($assetBase.'costumer-documentation-optimized.webp') }}" alt="Home service documentation in Bali" width="640" height="1137" loading="lazy" decoding="async" />
           </div>
           <div class="extra-card-body">
             <span class="extra-card-badge">{{ $siteSettings['extra_card3_badge'] ?? 'Home Care Service' }}</span>

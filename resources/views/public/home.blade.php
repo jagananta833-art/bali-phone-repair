@@ -1422,9 +1422,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">iPhone Screen Repair</h3>
-            <div class="card-price-text">Rp 500.000 - 1.500.000</div>
-            <p class="card-explanation">Cracked or shattered iPhone screen? We replace it on the spot at your villa or hotel with high-quality screens. All iPhone models supported.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Screen%20Repair.%20Rp%20500.000%20-%20Rp%201.500.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <div class="card-price-text">Rp 600.000 - 9.500.000</div>
+            <p class="card-explanation">Cracked or shattered screen? Replaced on-site at your villa or hotel. Price shown is an estimate only and varies by phone model — ask our admin for an exact quote.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20an%20LCD%20%2F%20Screen%20Repair%20quote%20for%20my%20phone%20model.%20Can%20you%20help%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

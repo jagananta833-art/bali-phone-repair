@@ -1473,9 +1473,8 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Water Damage Recovery</h3>
-            <div class="card-price-text">Rp 500.000</div>
-            <p class="card-explanation">Dropped your phone in the pool or ocean? Time is critical. We perform professional ultrasonic board recovery to save your phone and data.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Water%20Damage%20Recovery.%20Rp%20500.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <p class="card-explanation">Dropped your phone in the pool or ocean? Time is critical. We perform professional ultrasonic board recovery to save your phone and data — repair cost depends on further technician inspection.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Water%20Damage%20Recovery%20inspection%20for%20my%20device.%20Can%20you%20help%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

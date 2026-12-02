@@ -238,25 +238,28 @@
     }
     .hero-bg-slider {
       position: absolute;
-      inset: 0;
+      top: 68px;
+      left: 0;
+      right: 0;
+      height: auto;
       z-index: 1;
       overflow: hidden;
       pointer-events: none;
     }
     .hero-bg-slide {
-      position: absolute;
-      inset: 0;
+      position: relative;
       width: 100%;
-      height: 100%;
-      object-fit: cover;
-      object-position: center 50%;
+      height: auto;
+      object-fit: contain;
+      object-position: center top;
+      display: block;
       opacity: 1;
       transform: scale(1);
     }
     .hero-bg-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(11, 15, 25, 0.48) 0%, rgba(15, 23, 42, 0.65) 100%);
+      background: linear-gradient(180deg, rgba(11, 15, 25, 0.42) 0%, rgba(11, 15, 25, 0.62) 72%, #0b0f19 100%);
     }
     .hero-content {
       max-width: 960px;

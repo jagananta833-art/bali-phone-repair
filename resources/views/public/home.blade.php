@@ -1489,9 +1489,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">MacBook Keyboard &amp; Fan Repair</h3>
-            <div class="card-price-text">Rp 600.000 - 1.400.000</div>
-            <p class="card-explanation">Sticky keys, unresponsive trackpad clicks, overheating CPU, or noisy fans. Genuine replacement parts and thermal service.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20MacBook%20or%20Laptop%20Repair.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <div class="card-price-text">Rp 800.000 - 2.250.000</div>
+            <p class="card-explanation">Sticky keys, noisy fans, or keyboard replacement? Cost adjusts to whether your MacBook uses a US or UK keyboard layout — chat directly with our admin for an exact quote.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20a%20MacBook%20Keyboard%20(US%2FUK)%20or%20Fan%20Repair%20quote.%20Can%20you%20help%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

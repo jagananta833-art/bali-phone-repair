@@ -96,6 +96,12 @@
       --color-white: #ffffff;
     }
 
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow-x: clip;
+    }
+
     body {
       margin: 0;
       font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
@@ -1023,13 +1029,56 @@
         grid-template-columns: 1fr;
       }
       .hero-container {
-        padding: 100px 16px 50px;
+        padding: 96px 16px 40px;
+      }
+      .hero-bg-slider {
+        height: 440px;
+        bottom: auto;
       }
       .hero-bg-slide {
-        background-position: center 50%;
+        object-fit: cover;
+        object-position: 42% center;
+      }
+      .hero-bg-overlay {
+        background: linear-gradient(180deg, rgba(11, 15, 25, 0.48) 0%, rgba(11, 15, 25, 0.68) 72%, #0b0f19 100%);
+      }
+      .hero-headline {
+        font-size: clamp(26px, 7.2vw, 36px);
+      }
+      .hero-description {
+        font-size: 15px;
+        margin-bottom: 22px;
+      }
+      .hero-cta-buttons {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        margin-bottom: 28px;
+      }
+      .btn-hero-quote,
+      .btn-hero-view-services {
+        width: 100%;
+        justify-content: center;
+        box-sizing: border-box;
       }
       .top-header-inner {
-        padding: 0 16px;
+        padding: 0 14px;
+        gap: 8px;
+      }
+      .brand-logo-img {
+        width: 36px;
+        height: 36px;
+      }
+      .brand-text-block strong {
+        font-size: 14px;
+      }
+      .brand-text-block small {
+        font-size: 10.5px;
+      }
+      .btn-quote-pill {
+        padding: 7px 12px;
+        font-size: 12px;
+        white-space: nowrap;
       }
       .header-wa-link {
         display: none;
@@ -1600,7 +1649,7 @@
         <p class="section-main-subtitle">Bali Phone Repair operates certified physical walk-in workshops and mobile technician dispatch across South Bali. Visit our branches or book an on-site villa service.</p>
       </div>
 
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px; max-width: 1200px; margin: 0 auto; padding: 0 16px;">
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; max-width: 1200px; margin: 0 auto; padding: 0 16px;">
         <!-- Card 1: iSmart Canggu -->
         <article style="background: #ffffff; border: 1px solid var(--color-gray-200); border-radius: 16px; padding: 24px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); display: flex; flex-direction: column;">
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
@@ -1696,7 +1745,7 @@
           <span style="font-size: 13px; font-weight: 700; color: #1e3a34; letter-spacing: 1px; display: inline-flex; align-items: center; gap: 6px;">🍀 // MORE BENEFITS</span>
         </div>
 
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 48px; align-items: center;">
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 36px; align-items: center;">
           <!-- Left: Narrative -->
           <div>
             <h2 style="font-size: clamp(26px, 3.5vw, 38px); font-weight: 900; color: var(--color-gray-900); line-height: 1.25; margin: 0 0 16px; letter-spacing: -0.03em;">

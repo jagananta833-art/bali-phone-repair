@@ -985,8 +985,21 @@
       .trust-bar-inner {
         grid-template-columns: repeat(2, 1fr);
       }
+      .hero-bg-slider {
+        top: 68px;
+        height: auto;
+        bottom: auto;
+      }
       .hero-bg-slide {
-        background-position: center 50%;
+        position: relative;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        object-position: center top;
+        display: block;
+      }
+      .hero-bg-overlay {
+        background: linear-gradient(180deg, rgba(11, 15, 25, 0.42) 0%, rgba(11, 15, 25, 0.62) 72%, #0b0f19 100%);
       }
       .nav-links-desktop {
         display: none;
@@ -1032,15 +1045,20 @@
         padding: 96px 16px 40px;
       }
       .hero-bg-slider {
-        height: 440px;
+        top: 68px;
+        height: auto;
         bottom: auto;
       }
       .hero-bg-slide {
-        object-fit: cover;
-        object-position: 42% center;
+        position: relative;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+        object-position: center top;
+        display: block;
       }
       .hero-bg-overlay {
-        background: linear-gradient(180deg, rgba(11, 15, 25, 0.48) 0%, rgba(11, 15, 25, 0.68) 72%, #0b0f19 100%);
+        background: linear-gradient(180deg, rgba(11, 15, 25, 0.42) 0%, rgba(11, 15, 25, 0.62) 72%, #0b0f19 100%);
       }
       .hero-headline {
         font-size: clamp(26px, 7.2vw, 36px);

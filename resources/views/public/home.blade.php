@@ -1439,9 +1439,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">iPhone Battery Replacement</h3>
-            <div class="card-price-text">Rp 400.000 - 800.000</div>
-            <p class="card-explanation">Battery draining fast or phone shutting down? We replace your battery with a premium cell so it lasts all day again.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Battery%20Replacement.%20Rp%20400.000%20-%20Rp%20800.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <div class="card-price-text">Rp 300.000 - 1.800.000</div>
+            <p class="card-explanation">Battery draining fast? We offer 3 battery options so you can match your budget and iPhone model — contact our admin to ask for an exact quote.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20an%20iPhone%20Battery%20Replacement%20quote%20for%20my%20iPhone%20model.%20Can%20you%20help%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

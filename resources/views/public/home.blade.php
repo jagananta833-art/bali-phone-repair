@@ -1456,9 +1456,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Charging Port Repair</h3>
-            <div class="card-price-text">Rp 300.000</div>
-            <p class="card-explanation">Phone not charging or cable keeps falling out? We clean or replace your charging port so your phone charges reliably again.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Charging%20Port%20Repair.%20Rp%20300.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <div class="card-price-text">Rp 350.000 - 2.350.000</div>
+            <p class="card-explanation">Phone not charging? Choose between 2 charging port options (OEM or Original) — contact our admin to ask for an exact quote.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20a%20Charging%20Port%20Repair%20quote%20(OEM%20or%20Original)%20for%20my%20phone.%20Can%20you%20help%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

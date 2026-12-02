@@ -1506,9 +1506,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Software Fix &amp; Data Recovery</h3>
-            <div class="card-price-text">Rp 200.000 - 500.000</div>
-            <p class="card-explanation">Phone frozen, crashing, or stuck on the Apple logo? We diagnose software issues, restore data, and perform clean factory resets.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Software%20Fix%20or%20Data%20Recovery.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <div class="card-price-text">Rp 200.000 - 750.000</div>
+            <p class="card-explanation">Phone frozen or stuck on the Apple logo? We check if your data needs to be backed up first, and for any other issues you can contact our admin directly.</p>
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Software%20Fix%20or%20Data%20Recovery.%20Can%20you%20check%20my%20device%20and%20data%20backup%20options%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>

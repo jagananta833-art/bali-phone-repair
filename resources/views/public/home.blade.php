@@ -40,7 +40,7 @@
         ['initials' => 'MB', 'name' => 'Marco B.', 'area' => 'Ubud', 'quote' => 'My iPhone battery was dying by lunchtime. The technician replaced it at my Airbnb in Ubud and now it easily lasts the entire day. Top notch service.'],
     ]);
     $homepageTestimonials = $fallbackTestimonials;
-    $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
+    $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-car-white.webp');
     $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.webp');
     $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.webp');
     $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.webp');
@@ -250,7 +250,7 @@
     .hero-bg-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(11, 15, 25, 0.30) 0%, rgba(15, 23, 42, 0.48) 100%);
+      background: linear-gradient(180deg, rgba(11, 15, 25, 0.48) 0%, rgba(15, 23, 42, 0.65) 100%);
     }
     .hero-content {
       max-width: 960px;
@@ -1243,13 +1243,13 @@
     <!-- Hero Section (Enlarged Title + Photo Background Slideshow + 3 Horizontal Photos) -->
     <section class="hero-container">
       @php
-        $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-slide3.webp');
+        $heroBgImg = !empty($siteSettings['hero_bg_image']) ? $siteSettings['hero_bg_image'] : ($assetBase.'hero-bg-car-white.webp');
         $heroCard1Img = !empty($siteSettings['hero_card1_image']) ? $siteSettings['hero_card1_image'] : ($assetBase.'teknisi1-optimized.webp');
         $heroCard2Img = !empty($siteSettings['hero_card2_image']) ? $siteSettings['hero_card2_image'] : ($assetBase.'teknisia1-optimized.webp');
         $heroCard3Img = !empty($siteSettings['hero_card3_image']) ? $siteSettings['hero_card3_image'] : ($assetBase.'teknisib1-optimized.webp');
       @endphp
       <div class="hero-bg-slider" aria-hidden="true">
-        <img class="hero-bg-slide active" src="{{ asset($heroBgImg) }}" alt="" width="1024" height="682" fetchpriority="high" decoding="sync" />
+        <img class="hero-bg-slide active" src="{{ asset($heroBgImg) }}" alt="" width="1024" height="576" fetchpriority="high" decoding="sync" />
         <div class="hero-bg-overlay"></div>
       </div>
       <div class="hero-content">

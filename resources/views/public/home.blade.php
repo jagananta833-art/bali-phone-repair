@@ -608,7 +608,13 @@
       font-size: 19px;
       font-weight: 700;
       color: var(--color-gray-900);
-      margin: 0 0 10px;
+      margin: 0 0 6px;
+    }
+    .card-price-text {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--color-gray-900);
+      margin: 0 0 12px;
     }
     .card-explanation {
       font-size: 14px;
@@ -1261,7 +1267,7 @@
             <i class="fa-brands fa-whatsapp" style="font-size: 1.2em;"></i> {{ $siteSettings['hero_cta_text'] ?? 'Get a Free Quote' }}
           </a>
           <a class="btn-hero-view-services" href="#services">
-            View Services <i class="fa-solid fa-arrow-down"></i>
+            View Services &amp; Prices <i class="fa-solid fa-arrow-down"></i>
           </a>
         </div>
 
@@ -1323,7 +1329,7 @@
       <div class="section-head-center">
         <span class="section-eyebrow-pill"><i class="fa-solid fa-wrench"></i> {{ $siteSettings['services_eyebrow'] ?? 'What We Fix' }}</span>
         <h2 class="section-main-title">{{ $siteSettings['services_title'] ?? 'Our Repair Services' }}</h2>
-        <p class="section-main-subtitle">{{ $siteSettings['services_subtitle'] ?? 'Professional phone and laptop repairs at your location. Parts, labor, and travel included — contact us for a free quote.' }}</p>
+        <p class="section-main-subtitle">{{ $siteSettings['services_subtitle'] ?? 'Professional phone and laptop repairs at your location. All prices include parts, labor, and travel.' }}</p>
       </div>
 
       <!-- Filter Buttons -->
@@ -1346,8 +1352,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">iPhone Screen Repair</h3>
+            <div class="card-price-text">Rp 500.000 - 1.500.000</div>
             <p class="card-explanation">Cracked or shattered iPhone screen? We replace it on the spot at your villa or hotel with high-quality screens. All iPhone models supported.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Screen%20Repair.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Screen%20Repair.%20Rp%20500.000%20-%20Rp%201.500.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>
@@ -1362,8 +1369,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">iPhone Battery Replacement</h3>
+            <div class="card-price-text">Rp 400.000 - 800.000</div>
             <p class="card-explanation">Battery draining fast or phone shutting down? We replace your battery with a premium cell so it lasts all day again.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Battery%20Replacement.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20iPhone%20Battery%20Replacement.%20Rp%20400.000%20-%20Rp%20800.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>
@@ -1378,8 +1386,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Charging Port Repair</h3>
+            <div class="card-price-text">Rp 300.000</div>
             <p class="card-explanation">Phone not charging or cable keeps falling out? We clean or replace your charging port so your phone charges reliably again.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Charging%20Port%20Repair.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Charging%20Port%20Repair.%20Rp%20300.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>
@@ -1394,8 +1403,9 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Water Damage Recovery</h3>
+            <div class="card-price-text">Rp 500.000</div>
             <p class="card-explanation">Dropped your phone in the pool or ocean? Time is critical. We perform professional ultrasonic board recovery to save your phone and data.</p>
-            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Water%20Damage%20Recovery.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
+            <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Water%20Damage%20Recovery.%20Rp%20500.000.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
             </a>
           </div>
@@ -1410,6 +1420,7 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">MacBook Keyboard &amp; Fan Repair</h3>
+            <div class="card-price-text">Rp 600.000 - 1.400.000</div>
             <p class="card-explanation">Sticky keys, unresponsive trackpad clicks, overheating CPU, or noisy fans. Genuine replacement parts and thermal service.</p>
             <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20MacBook%20or%20Laptop%20Repair.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
@@ -1426,6 +1437,7 @@
           </div>
           <div class="card-text-body">
             <h3 class="card-service-title">Software Fix &amp; Data Recovery</h3>
+            <div class="card-price-text">Rp 200.000 - 500.000</div>
             <p class="card-explanation">Phone frozen, crashing, or stuck on the Apple logo? We diagnose software issues, restore data, and perform clean factory resets.</p>
             <a class="btn-card-whatsapp" href="https://wa.me/{{ $whatsapp }}?text=Hi!%20I%20need%20Software%20Fix%20or%20Data%20Recovery.%20Can%20you%20come%20to%20my%20location%3F" target="_blank" rel="noreferrer">
               <i class="fa-brands fa-whatsapp"></i> Book Repair
